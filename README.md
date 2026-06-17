@@ -31,51 +31,48 @@ I enjoy building intelligent software, exploring modern AI technologies, and des
 
 ## ⭐️ More Projects
 
+
 <table>
   <tbody>
     <tr>
-      <td><a href="https://github.com/Furkan-Gulsen/golang-url-shortener"><b>🚀 Golang URL Shortener</b></a></td>
-      <td>This URL shortener service, built with Go and Hexagonal Architecture, leverages a serverless approach for efficient scalability and performance.</td>
+      <td><a href="https://github.com/NathishN/E-Commerce_Demand---Profitability_Intelligence_System"><b>📈 E-Commerce Demand & Profitability Intelligence System</b></a></td>
+      <td>An end-to-end Python, SQL, and Power BI intelligence system analyzing 100k+ e-commerce records to optimize logistics, forecast demand, and uncover profit leakages.</td>
     </tr>
-	  <tr>
-      <td><a href="https://github.com/Furkan-Gulsen/Event-Driven-Architecture-with-Golang"><b>⚽️ Event Driven Architecture with Golang</b></a></td>
-      <td>The projects aims to integrate incoming GitHub webhooks with Grafana and Slack, essentially adding annotations and sending messages when a new commit is pushed. </td>
+
+<tr>
+      <td><a href="https://github.com/NathishN/hr-policy-rag-chatbot"><b>🤖 HR Policy RAG Chatbot</b></a></td>
+      <td>A FastAPI-based Retrieval-Augmented Generation (RAG) application that ingests HR policy documents, generates embeddings, stores them in Pinecone, and enables context-aware question answering.</td>
     </tr>
-    <tr>
-      <td><a href="https://github.com/Furkan-Gulsen/microservices-with-go"><b>🤖 Microservices with Go</b></a></td>
-      <td>The project utilizes Go, Kubernetes, RabbitMQ, MongoDB, Postgres, and a microservices architecture.</td>
+
+<tr>
+      <td><a href="https://github.com/NathishN/Multi_Agent_System_With_CrewAi"><b>🧠 Multi-Agent System with CrewAI</b></a></td>
+      <td>An AI-powered multi-agent system built with CrewAI to automate complex workflows through collaboration between specialized AI agents.</td>
     </tr>
-    <tr>
-      <td><a href="https://github.com/Furkan-Gulsen/NBA-Simulator-with-Golang"><b>🏀 NBA Simulator with Golang</b></a></td>
-      <td>The NBA Simulator is a Go-based application designed to simulate various aspects of NBA games.</td>
+
+<tr>
+      <td><a href="https://github.com/NathishN/Movie_Recommendation_System"><b>🎬 Movie Recommendation System</b></a></td>
+      <td>A machine learning recommendation engine that suggests personalized movies using collaborative and content-based filtering techniques.</td>
     </tr>
-    <tr>
-      <td><a href="https://github.com/Furkan-Gulsen/gocircuit"><b>⚡️ Go Circuit Breaker</b></a></td>
-      <td>Go Circuit Breaker is a robust and flexible Go package that provides a Circuit Breaker implementation for managing unreliable or slow dependencies in your Go applications.</td>
+
+<tr>
+      <td><a href="https://github.com/NathishN/healthcare-patient-analysis"><b>🏥 Healthcare Patient Analysis</b></a></td>
+      <td>A healthcare analytics project focused on extracting actionable insights from patient data through data analysis and visualization.</td>
     </tr>
-    <tr>
-      <td><a href="https://github.com/Furkan-Gulsen/social-distance-detection"><b>🚑 Social Distance Detection</b></a></td>
-      <td>The project that measures the social distance between people in the video through YOLOv3, OpenCV and algorithms, and shows this visually and numerically.</td>
+
+<tr>
+      <td><a href="https://github.com/NathishN/streamlit-genai-chatbot"><b>💬 Streamlit GenAI Chatbot</b></a></td>
+      <td>An interactive Generative AI chatbot built with Streamlit, delivering conversational AI experiences powered by modern Large Language Models.</td>
     </tr>
-    <tr>
-      <td><a href="https://github.com/Furkan-Gulsen/Checkout-System"><b>🧺 Shopping Checkout Application</b></a></td>
-      <td>The project is a mini e-commerce checkout developed with Go, incorporating features such as cart management, various product types, and promotions.</td>
+
+<tr>
+      <td><a href="https://github.com/NathishN/Customer_Shopping_Behaviour_Analysis"><b>🛍️ Customer Shopping Behaviour Analysis</b></a></td>
+      <td>An end-to-end analytics pipeline that uncovers retail trends to improve customer retention, sales performance, and business decisions.</td>
     </tr>
-    <tr>
-      <td><a href="https://github.com/Furkan-Gulsen/redis-sentinel-pubsub-demo"><b>🚗 Redis Sentinel Pub/Sub Demo</b></a></td>
-      <td>The project demonstrates the implementation and functionality of Redis, Redis Sentinel, and Pub/Sub systems.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/Furkan-Gulsen/reliable_messaging_system"><b>💬 Reliable Messaging System</b></a></td>
-      <td>A robust, distributed message processing system built with Go, implementing a microservices architecture.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/Furkan-Gulsen/telegram-multi-agent-ai-bot"><b>🦾 Telegram Multi-Agent AI Bot</b></a></td>
-      <td>Telegram Multi-Agent AI Bot is an AI-driven chatbot that uses LangChain and MongoDB Atlas Search for contextual conversations and intelligent responses.</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/Furkan-Gulsen/Traefik-Auth-API-Gateway"><b>🔄 Traefik Auth API Gateway</b></a></td>
-  	  <td>The project demonstrates how to use Traefik as a gateway with Docker Compose, implementing an authentication service, MongoDB, Redis, and multiple backend services.</td>
+
+ <tr>
+      <td><a href="https://github.com/NathishN/customer_segementation_unsupervised_ml"><b>👥 Customer Segmentation using Unsupervised Learning</b></a></td>
+      <td>Applied K-Means and Agglomerative Clustering to segment 2,240+ customers based on demographics and purchasing behavior.</td>
     </tr>
   </tbody>
 </table>
+
